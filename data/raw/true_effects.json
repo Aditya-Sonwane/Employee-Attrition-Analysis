@@ -1,0 +1,37 @@
+{
+  "seed": 42,
+  "target_attrition": 0.175,
+  "effects": {
+    "overtime_yes": 0.85,
+    "job_satisfaction_per_point": -0.55,
+    "work_life_balance_per_point": -0.25,
+    "compa_ratio_per_unit": -3.0,
+    "years_since_promotion_per_year": 0.12,
+    "hike_pct_per_point": -0.06,
+    "prev_companies_per_company": 0.12,
+    "age_per_year": -0.015,
+    "tenure_under_1y": 0.5,
+    "tenure_1_to_2y": 0.35,
+    "tenure_4_to_8y": -0.3,
+    "tenure_8y_plus": -0.6,
+    "work_mode_office": 0.2,
+    "work_mode_remote": -0.15,
+    "commute_km_per_km": 0.012,
+    "single": 0.1,
+    "gender": 0.0,
+    "education": 0.0,
+    "training_hours": 0.0,
+    "city": 0.0
+  },
+  "department_effects": {
+    "Software Development": 0.0,
+    "Quality Assurance": 0.05,
+    "Data & Analytics": -0.1,
+    "Infrastructure & Support": 0.15,
+    "Delivery Management": 0.2,
+    "Sales & Pre-sales": 0.5,
+    "Human Resources": -0.2,
+    "Finance & Admin": -0.35,
+    "Customer Operations": 0.3
+  }
+}
